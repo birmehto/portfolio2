@@ -3,6 +3,7 @@ import type { ContactLink, NavLink, Project, Skill, Stat, WidgetCard } from '../
 export const NAV_LINKS: NavLink[] = [
   { label: 'About', href: '#about' },
   { label: 'Skills', href: '#skills' },
+  { label: 'Projects', href: '/projects' },
   { label: 'Contact', href: '#contact' },
 ]
 
@@ -18,7 +19,7 @@ export const WIDGET_CARDS: WidgetCard[] = [
 ]
 
 export const STATS: Stat[] = [
-  { number: '2+', label: 'years with Flutter' },
+  { number: '3+', label: 'years with Flutter' },
   { number: '16+', label: 'apps shipped' },
   { number: '2', label: 'open-source packages' },
   { number: '8', label: 'clients worked with' },
@@ -38,6 +39,20 @@ export const SKILLS: Skill[] = [
 ]
 
 export const PROJECTS: Project[] = [
+  {
+    id: 'oswal-solar-pump',
+    title: 'Oswal Solar Pump',
+    description: 'A comprehensive mobile solution for solar water pump management, monitoring, and service tracking across agricultural installations.',
+    icon: '\u2600\uFE0F',
+    tags: [
+      { label: 'Flutter', variant: 'default' },
+      { label: 'IoT', variant: 'orange' },
+      { label: 'Bloc', variant: 'purple' },
+    ],
+    links: [
+      { label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.solar.oswal' },
+    ],
+  },
   {
     id: 'hni360',
     title: 'HNI360',
@@ -67,20 +82,7 @@ export const PROJECTS: Project[] = [
       { label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.lotus.digitalmedia' },
     ],
   },
-  {
-    id: 'oswal-solar-pump',
-    title: 'Oswal Solar Pump',
-    description: 'A comprehensive mobile solution for solar water pump management, monitoring, and service tracking across agricultural installations.',
-    icon: '\u2600\uFE0F',
-    tags: [
-      { label: 'Flutter', variant: 'default' },
-      { label: 'IoT', variant: 'orange' },
-      { label: 'Bloc', variant: 'purple' },
-    ],
-    links: [
-      { label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.solar.oswal' },
-    ],
-  },
+
   {
     id: 'tracktide',
     title: 'Track Tide',
