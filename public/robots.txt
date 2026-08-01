@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bir-mehto.vercel.app/sitemap.xml
