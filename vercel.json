@@ -1,6 +1,7 @@
 {
   "rewrites": [
-    { "source": "/((?!favicon|apple-touch-icon|og-image|robots|sitemap|resume|images).*)", "destination": "/index.html" }
+    { "source": "/projects", "destination": "/index.html" },
+    { "source": "/projects/", "destination": "/index.html" }
   ],
   "headers": [
     {

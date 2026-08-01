@@ -4,6 +4,7 @@ import { Footer } from './components/layout/Footer'
 import { BackToTop } from './components/ui/BackToTop'
 import Home from './pages/Home'
 import ProjectsPage from './pages/ProjectsPage'
+import NotFound from './pages/NotFound'
 
 export default function App() {
   return (
@@ -14,6 +15,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/projects" element={<ProjectsPage />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer />
       <BackToTop />
