@@ -1,7 +1,8 @@
-import { useRef, useEffect } from 'react'
-import { Link } from 'react-router-dom'
+import { useRef, useEffect, useState } from 'react'
+import { Link } from 'react-router'
 import { PROJECTS } from '../data/content'
 import { TiltCard } from '../components/ui/TiltCard'
+import { useDocumentTitle } from '../hooks/useDocumentTitle'
 
 const TAG_CLASSES: Record<string, string> = {
   default: 'project-tag',
@@ -23,6 +24,7 @@ const BANNER_GRADIENTS: Record<string, string> = {
 
 function ProjectCard({ project, index }: { project: typeof PROJECTS[number]; index: number }) {
   const ref = useRef<HTMLDivElement>(null)
+  const [imgFailed, setImgFailed] = useState(false)
 
   useEffect(() => {
     const el = ref.current
@@ -41,20 +43,22 @@ function ProjectCard({ project, index }: { project: typeof PROJECTS[number]; ind
     return () => observer.disconnect()
   }, [index])
 
+  const showImage = project.image && !imgFailed
+
   return (
     <div ref={ref} className="project-wrapper reveal">
       <TiltCard className="project-card" maxTilt={6}>
-        <div
-          className="project-preview"
-          style={project.image ? {} : { background: BANNER_GRADIENTS[project.id] }}
-        >
-          {project.image ? (
-            <img src={project.image} alt={project.title} className="project-banner" />
-          ) : (
-            <>
-              <div className="preview-bg" />
-              <span className="preview-icon">{project.icon}</span>
-            </>
+        <div className="project-preview" style={{ background: BANNER_GRADIENTS[project.id] }}>
+          <div className="preview-bg" />
+          <span className="preview-icon">{project.icon}</span>
+          {showImage && (
+            <img
+              src={project.image}
+              alt={project.title}
+              className="project-banner"
+              loading="lazy"
+              onError={() => setImgFailed(true)}
+            />
           )}
         </div>
         <div className="project-body">
@@ -82,6 +86,8 @@ function ProjectCard({ project, index }: { project: typeof PROJECTS[number]; ind
 }
 
 export default function ProjectsPage() {
+  useDocumentTitle('Work | Bir Mehto')
+
   return (
     <main className="page-projects">
       <div className="projects-hero">

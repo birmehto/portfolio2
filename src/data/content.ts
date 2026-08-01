@@ -1,24 +1,14 @@
-import type { ContactLink, NavLink, Project, Skill, Stat, WidgetCard } from '../types'
+import type { ContactLink, NavLink, Project, Skill, Stat } from '../types'
 
 export const NAV_LINKS: NavLink[] = [
   { label: 'About', href: '#about' },
+  { label: 'Work', href: '/projects' },
   { label: 'Skills', href: '#skills' },
   { label: 'Contact', href: '#contact' },
 ]
 
-export const WIDGET_CARDS: WidgetCard[] = [
-  { label: 'Container', color: 'blue' },
-  { label: 'Row', color: 'green' },
-  { label: 'Column', color: 'purple' },
-  { label: 'Text', color: 'orange' },
-  { label: 'Icon', color: 'pink' },
-  { label: 'Stack', color: 'teal' },
-  { label: 'ListView', color: 'amber' },
-  { label: 'GestureDetector', color: 'indigo' },
-]
-
 export const STATS: Stat[] = [
-  { number: '2+', label: 'years with Flutter' },
+  { number: '3+', label: 'years with Flutter' },
   { number: '16+', label: 'apps shipped' },
   { number: '2', label: 'open-source packages' },
   { number: '8', label: 'clients worked with' },
@@ -27,6 +17,8 @@ export const STATS: Stat[] = [
 export const SKILLS: Skill[] = [
   { id: 'flutter', name: 'Flutter', description: 'Cross-platform UI toolkit', icon: 'FL', color: 'blue' },
   { id: 'dart', name: 'Dart', description: 'Type-safe language', icon: 'DT', color: 'purple' },
+  { id: 'python', name: 'Python', description: 'Backend scripting & automation', icon: 'PY', color: 'blue' },
+  { id: 'kotlin', name: 'Kotlin', description: 'Native Android development', icon: 'KT', color: 'orange' },
   { id: 'riverpod', name: 'Riverpod', description: 'Reactive state management', icon: 'RP', color: 'green' },
   { id: 'bloc', name: 'Bloc', description: 'Predictable state container', icon: 'BC', color: 'orange' },
   { id: 'firebase', name: 'Firebase', description: 'Auth, Firestore, Functions', icon: 'FB', color: 'blue' },
@@ -39,10 +31,41 @@ export const SKILLS: Skill[] = [
 
 export const PROJECTS: Project[] = [
   {
+    id: 'oswal-solar-pump',
+    title: 'Oswal Solar Pump',
+    description: 'A comprehensive mobile solution for solar water pump management, monitoring, and service tracking across agricultural installations.',
+    icon: '\u2600\uFE0F',
+    image: '/images/oswal-solar-pump.png',
+    tags: [
+      { label: 'Flutter', variant: 'default' },
+      { label: 'IoT', variant: 'orange' },
+      { label: 'Bloc', variant: 'purple' },
+    ],
+    links: [
+      { label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.solar.oswal' },
+    ],
+  },
+  {
+    id: 'lotus-digital-media',
+    title: 'Lotus Digital Media',
+    description: 'A digital signage platform for restaurants to manage and display dynamic ads, promotions, and menu content on TV screens in real time.',
+    icon: '\uD83D\uDCFA',
+    image: '/images/lotus-digital-media.png',
+    tags: [
+      { label: 'Flutter', variant: 'default' },
+      { label: 'Firebase', variant: 'green' },
+      { label: 'Riverpod', variant: 'purple' },
+    ],
+    links: [
+      { label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.lotus.digitalmedia' },
+    ],
+  },
+  {
     id: 'hni360',
     title: 'HNI360',
     description: 'A business productivity platform for ticket management, team collaboration, and streamlined workflow tracking across organizations.',
     icon: '\uD83C\uDF10',
+    image: '/images/hni360.png',
     tags: [
       { label: 'Flutter', variant: 'orange' },
       { label: 'REST API', variant: 'default' },
@@ -54,38 +77,11 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
-    id: 'lotus-digital-media',
-    title: 'Lotus Digital Media',
-    description: 'A digital signage platform for restaurants to manage and display dynamic ads, promotions, and menu content on TV screens in real time.',
-    icon: '\uD83D\uDCFA',
-    tags: [
-      { label: 'Flutter', variant: 'default' },
-      { label: 'Firebase', variant: 'green' },
-      { label: 'Riverpod', variant: 'purple' },
-    ],
-    links: [
-      { label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.lotus.digitalmedia' },
-    ],
-  },
-  {
-    id: 'oswal-solar-pump',
-    title: 'Oswal Solar Pump',
-    description: 'A comprehensive mobile solution for solar water pump management, monitoring, and service tracking across agricultural installations.',
-    icon: '\u2600\uFE0F',
-    tags: [
-      { label: 'Flutter', variant: 'default' },
-      { label: 'IoT', variant: 'orange' },
-      { label: 'Bloc', variant: 'purple' },
-    ],
-    links: [
-      { label: 'Play Store', url: 'https://play.google.com/store/apps/details?id=com.solar.oswal' },
-    ],
-  },
-  {
     id: 'tracktide',
     title: 'Track Tide',
     description: 'A workforce management app for tracking work hours, leave requests, attendance, and GPS-verified check-ins with automated reporting.',
     icon: '\uD83D\uDCCB',
+    image: '/images/tracktide.png',
     tags: [
       { label: 'Flutter', variant: 'purple' },
       { label: 'Firebase', variant: 'green' },
@@ -101,6 +97,7 @@ export const PROJECTS: Project[] = [
     title: 'APS Solar Pump',
     description: 'An app for solar pump companies to streamline and manage solar pump installations in residential homes with engineer tracking and client management.',
     icon: '\u2600\uFE0F',
+    image: '/images/aps-solar-pump.png',
     tags: [
       { label: 'Flutter', variant: 'default' },
       { label: 'IoT', variant: 'orange' },
@@ -115,6 +112,7 @@ export const PROJECTS: Project[] = [
     title: 'Dynamech',
     description: 'A comprehensive mechanical asset management and maintenance solution for tracking equipment, scheduling maintenance, and managing documentation.',
     icon: '\u2699\uFE0F',
+    image: '/images/dynamech.png',
     tags: [
       { label: 'Flutter', variant: 'orange' },
       { label: 'REST API', variant: 'default' },
@@ -129,6 +127,7 @@ export const PROJECTS: Project[] = [
     title: 'SusieQ 105 Customer',
     description: 'A smart food ordering and pickup companion — browse menus, customize meals, place orders, and schedule pickups from your favorite restaurants.',
     icon: '\uD83C\uDF54',
+    image: '/images/susieq-customer.png',
     tags: [
       { label: 'Flutter', variant: 'default' },
       { label: 'Firebase', variant: 'green' },
@@ -143,6 +142,7 @@ export const PROJECTS: Project[] = [
     title: 'SusieQ 105 Branch',
     description: 'An operations app for staff and managers at SusieQ to manage live orders, track customer details, process customizations, and print thermal receipts.',
     icon: '\uD83C\uDFEA',
+    image: '/images/susieq-branch.png',
     tags: [
       { label: 'Flutter', variant: 'purple' },
       { label: 'Firebase', variant: 'green' },
