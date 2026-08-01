@@ -32,11 +32,6 @@ export interface ContactLink {
   href: string
 }
 
-export interface WidgetCard {
-  label: string
-  color: 'blue' | 'purple' | 'green' | 'orange' | 'pink' | 'teal' | 'amber' | 'indigo'
-}
-
 export interface NavLink {
   label: string
   href: string

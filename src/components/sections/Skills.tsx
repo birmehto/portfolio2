@@ -12,7 +12,7 @@ const COLOR_CLASSES: Record<string, string> = {
 }
 
 const CATEGORIES = [
-  { label: 'Languages', ids: ['flutter', 'dart'] },
+  { label: 'Languages', ids: ['flutter', 'dart', 'python', 'kotlin'] },
   { label: 'State & Backend', ids: ['riverpod', 'bloc', 'firebase', 'supabase'] },
   { label: 'DevOps & Tools', ids: ['rest', 'git', 'docker'] },
   { label: 'Design', ids: ['ux'] },

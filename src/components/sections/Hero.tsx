@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import { TiltCard } from '../ui/TiltCard'
 
 export function Hero() {
@@ -18,8 +19,8 @@ export function Hero() {
             </span>
           </div>
           <p className="hero-sub">
-            I build cross-platform apps that solve real problems &mdash; from IoT dashboards
-            and digital signage to workforce tools used by hundreds of businesses daily.
+            3+ years shipping Flutter apps to production &mdash; from IoT dashboards
+            to digital signage platforms used by hundreds of businesses daily.
           </p>
           <div className="hero-stats">
             <span className="hero-stat"><strong>3+</strong> years</span>
@@ -29,7 +30,7 @@ export function Hero() {
             <span className="hero-stat"><strong>8</strong> clients</span>
           </div>
           <div className="hero-actions">
-            <a href="/projects" className="btn btn-primary">View Work</a>
+            <Link to="/projects" className="btn btn-primary">View Work</Link>
             <a href="#contact" className="btn btn-outline">Get in Touch</a>
             <a href="/resume.pdf" className="btn btn-outline-accent" target="_blank" rel="noopener noreferrer">Resume</a>
           </div>

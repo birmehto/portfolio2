@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import { Link, useLocation, useNavigate } from 'react-router-dom'
+import { Link, useLocation, useNavigate } from 'react-router'
 import { useActiveSection } from '../../hooks/useActiveSection'
 import { useNavScroll } from '../../hooks/useNavScroll'
 import { NAV_LINKS } from '../../data/content'
